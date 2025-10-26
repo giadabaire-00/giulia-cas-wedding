@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Giulia & Cas in Puglia</title>
+    <!-- Load Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 1. CUSTOMIZE TAILWIND COLORS HERE: Coral/Terracotta and Deep Sea Blue -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // Primary Accent: Warm Coral/Terracotta (Sun/Earth/Food)
+              'coral-accent': {
+                50: '#FFF7F5',
+                100: '#FDECE6',
+                500: '#E9665B', /* Used for borders and underlines */
+                600: '#D9534F', /* Used for primary buttons */
+                700: '#C04A46', /* Used for button hover states */
+              },
+              // Secondary Accent: Deep Sea Blue (Mediterranean)
+              'sea-blue': {
+                50: '#F5FCFF',
+                500: '#3B82F6', /* Used for secondary accents and icons */
+                600: '#2563EB', /* Used for secondary buttons */
+                700: '#1D4ED8', /* Used for secondary button hover */
+              },
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        /* Custom styles for elegance */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+        
+        :root {
+            --primary: #374151; /* Dark Slate Gray for readability */
+            --secondary: #E9665B; /* Coral/Terracotta for underlines */
+            --background: #FFFCF5; /* Very pale, sun-drenched cream */
+            --heading-font: 'Playfair Display', serif;
+            --body-font: 'Inter', sans-serif;
+        }
+
+        body {
+            font-family: var(--body-font);
+            background-color: var(--background);
+            color: var(--primary);
+        }
+
+        .hero-title {
+            font-family: var(--heading-font);
+            font-weight: 700;
+        }
+
+        .section-title {
+            font-family: var(--heading-font);
+            /* Uses the CSS variable for the underline color */
+            border-bottom: 3px solid var(--secondary); 
+            display: inline-block;
+        }
+
+        /* Smooth scrolling for navigation */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/95 shadow-lg backdrop-blur-sm">
+        <!-- Links now use the new coral color on hover -->
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-center space-x-6">
+            <a href="#theday" class="text-sm font-medium hover:text-coral-accent-500 transition duration-150">The Day</a>
+            <a href="#explore" class="text-sm font-medium hover:text-coral-accent-500 transition duration-150">Puglia</a>
+            <a href="#logistics" class="text-sm font-medium hover:text-coral-accent-500 transition duration-150">Logistics</a>
+            <a href="#gifting" class="text-sm font-medium hover:text-coral-accent-500 transition duration-150">Gifting</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section (Subtle sunny background) -->
+    <section class="min-h-[70vh] flex items-center justify-center text-center bg-coral-accent-50 p-8">
+        <div class="space-y-6 max-w-4xl px-4">
+            <h1 class="hero-title text-5xl sm:text-7xl md:text-8xl text-gray-800 tracking-tight">
+                Giulia & Cas
+            </h1>
+            <p class="text-xl sm:text-2xl text-gray-600 font-light">
+                12/09/2026, Masseria Fulcignano, Puglia, Italy
+            </p>
+            <p class="text-lg text-gray-700 max-w-2xl mx-auto pt-4">
+                We can't wait to celebrate our love with you under the Italian sun! Prepare for a day of incredible food, stunning scenery, and endless dancing. 
+            </p>
+            <!-- Button uses the new Coral accent colors -->
+            <a href="#theday" class="inline-block mt-8 px-8 py-3 text-white font-semibold bg-coral-accent-600 rounded-full shadow-xl hover:bg-coral-accent-700 transition duration-300 transform hover:scale-105 uppercase tracking-wider">
+                View Details
+            </a>
+        </div>
+    </section>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-24">
+
+        <!-- 1. The Wedding Day Section -->
+        <section id="theday" class="text-center">
+            <h2 class="section-title text-3xl sm:text-4xl text-gray-800 mb-10 pb-2">
+                What to Expect on The Day
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8 text-left">
+                <!-- Ceremony Card -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-coral-accent-100 hover:shadow-xl transition duration-300">
+                    <h3 class="font-semibold text-xl mb-2 text-gray-900">The Ceremony</h4>
+                    <p class="text-sm text-coral-accent-500 mb-4"> 4:00 PM - 4:45 PM
+                    <p class="text-gray-700">
+                        Join us in the ancient courtyard of Masseria Fulcignano as we exchange vows. A moment of gathering before the party begins!
+                    </p>
+                </div>
+
+                <!-- Golden Hour & Bubbles (Vivid Food Focus) -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-coral-accent-100 hover:shadow-xl transition duration-300">
+                    <h3 class="font-semibold text-xl mb-2 text-gray-900"> Aperitivo</h3>
+                    <p class="text-sm text-coral-accent-500 mb-4">5:00 PM - 7:00 PM</p>
+                    <p class="text-gray-700">
+                        Experience the Tavolata Pugliese! This cocktail hour features incredible local nibbles, sun-ripened vegetables, and a rainbow of local wines. Look out for the cheese stall!
+                    </p>
+                </div>
+
+                <!-- Dinner & Dancing Card -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-coral-accent-100 hover:shadow-xl transition duration-300">
+                    <h3 class="font-semibold text-xl mb-2 text-gray-900">Golden Hour Dinner & Party</h3>
+                    <p class="text-sm text-coral-accent-500 mb-4">7:30 PM Onwards</p>
+                    <p class="text-gray-700">
+                        A multi-course Italian feast, followed by dancing beneath the open sky. Get ready for music, games, and maybe a little too much grappa.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Explore Puglia Section -->
+        <section id="explore" class="text-center">
+            <h2 class="section-title text-3xl sm:text-4xl text-gray-800 mb-10 pb-2">
+                Explore Puglia: Sun, Sea, and Stone
+            </h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-3xl mx-auto">
+                Extend your trip and explore the natural beauty and historic towns of the "heel of the boot."
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Alberobello Card (White Stone Theme) -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <img src="https://placehold.co/600x400/D1D5DB/FFFFFF?text=Alberobello+Trulli" alt="Alberobello Trulli" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-900 mb-1">Alberobello (The Stone Huts)</h3>
+                        <p class="text-sm text-gray-700">
+                            Wander through the maze of Trulli—the iconic, dry-stone dwellings with conical roofs. A truly unique piece of architecture.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Polignano a Mare Card (Sea Theme) -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <img src="https://placehold.co/600x400/9CA3AF/FFFFFF?text=Polignano+a+Mare+Coast" alt="Polignano a Mare Coast" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-900 mb-1">Polignano a Mare (Blue Grottos)</h3>
+                        <p class="text-sm text-gray-700">
+                            Famous for its cliffside caves and the crystalline blue waters of **Lama Monachile beach**. The views are breathtaking.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Ostuni Card (Sun/White Theme) -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <img src="https://placehold.co/600x400/4B5563/FFFFFF?text=Ostuni+White+City" alt="Ostuni White City" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-900 mb-1">Ostuni (The White City)</h3>
+                        <p class="text-sm text-gray-700">
+                            This dazzling white hilltop town glows under the sun and provides panoramic views of the olive groves extending to the sea.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Travel & Logistics Section -->
+        <section id="logistics" class="text-center">
+            <h2 class="section-title text-3xl sm:text-4xl text-gray-800 mb-10 pb-2">
+                Travel & Logistics
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <!-- Flight Information -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                    <!-- Icon now uses Deep Sea Blue -->
+                    <h3 class="font-semibold text-xl mb-3 text-gray-900 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-sea-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+                        Nearest Airport
+                    </h3>
+                    <p class="text-gray-700 mb-4">We recommend flying into Brindisi airport.</p>
+                    </ul>
+                </div>
+
+                <!-- Ground Transportation -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                    <!-- Icon now uses Deep Sea Blue -->
+                    <h3 class="font-semibold text-xl mb-3 text-gray-900 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-sea-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                        Accommodation & Transfers
+                    </h3>
+                    <p class="text-gray-700 mb-4">We strongly advise guests to **rent a car** to explore the area.</p>
+                    <p class="text-gray-700">
+                        to be confirmed.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Gifting Section -->
+        <section id="gifting" class="text-center bg-coral-accent-50 p-8 sm:p-12 rounded-2xl shadow-xl">
+            <h2 class="section-title text-3xl sm:text-4xl text-gray-800 mb-10 pb-2">
+                Gifting & Registry
+            </h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-4xl mx-auto">
+                Your presence is our most cherished gift! However, if you would like to contribute, we've set up two funds to help us carry on with our life plans.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <!-- Honeymoon (Coral/Terracotta) -->
+                <div class="p-6 bg-white rounded-xl border-t-4 border-coral-accent-500 shadow-lg">
+                    <h3 class="font-bold text-2xl text-gray-900 mb-3"> Honeymoon </h3>
+                    <p class="text-gray-700 mb-6">
+                     Your contribution will turn into experiences, flights, and memorable moments.
+                    </p>
+                    <a href="[Your Payment Link 1 - e.g., PayPal/Venmo/Zola]" target="_blank" class="inline-block w-full py-3 text-white font-semibold bg-coral-accent-600 rounded-lg shadow-md hover:bg-coral-accent-700 transition duration-300 uppercase tracking-wider">
+                        Contribute to our Honeymoon
+                    </a>
+                </div>
+
+                <!-- Future Finances/Moving out London (Deep Sea Blue) -->
+                <div class="p-6 bg-white rounded-xl border-t-4 border-sea-blue-500 shadow-lg">
+                    <h3 class="font-bold text-2xl text-gray-900 mb-3"> Dubai </h3>
+                    <p class="text-gray-700 mb-6">
+                        We are planning our big move to Dubai! This fund will assist with essential relocation costs and setting up our first home in the new city.
+                    </p>
+                    <a href="[Your Payment Link 2 - e.g., PayPal/Venmo/Zola]" target="_blank" class="inline-block w-full py-3 text-white font-semibold bg-sea-blue-600 rounded-lg shadow-md hover:bg-sea-blue-700 transition duration-300 uppercase tracking-wider">
+                        Contribute to our Future
+                    </a>
+                </div>
+            </div>
+            
+            <p class="text-sm text-gray-500 mt-8">
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 bg-gray-800 text-coral-accent-500">
+        <p class="text-sm">
+            We look forward to seeing you in Puglia! | Contact: Giulia's or Cas' number
+        </p>
+    </footer>
+    
+</body>
+</html>
